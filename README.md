@@ -20,8 +20,3 @@ It also includes a user-friendly web tool for estimating car prices.
 - Multiple Linear Regression
 - Joblib
 - Streamlit
-
-## Note
-
-This repository contains only the source code.  
-Dataset files, trained model files, reports, slides, and videos are not included.
